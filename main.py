@@ -21,6 +21,8 @@ import os
 import sys
 
 # The excuse: one sentence, 104 characters, no trailing newline in the file.
+# Fix pass (koordinator #43, 9 Des 2026): comment-only revision -- the line
+# below is untouched, so the bytes written to entry.txt are unchanged.
 LINE = (
     "I was ready at eight, but my toddler glued my shoes to the floor "
     "and demanded a later bedtime as ransom."
